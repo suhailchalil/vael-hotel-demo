@@ -6,8 +6,13 @@
 <title>Vael, a hotel on the black sand coast</title>
 <meta name="description" content="Twelve suites in basalt and glass at the edge of a black sand coast. A concept site.">
 <meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="Vael, a hotel on the black sand coast">
+<meta property="og:description" content="Twelve suites in basalt and glass at the edge of a black sand coast. A concept site.">
+<meta property="og:image" content="https://suhailchalil.github.io/vael-hotel-demo/assets/og.jpg">
+<meta property="og:url" content="https://suhailchalil.github.io/vael-hotel-demo/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <a class="skip" href="#story">Skip to content</a>
@@ -15,7 +20,7 @@
 <header class="top" data-top>
   <a class="logo" href="#hero" aria-label="Vael, back to top">VAEL</a>
   <nav aria-label="Main">
-    <a href="#story">The coast</a>
+    <a href="#coast">The coast</a>
     <a href="#suites">Suites</a>
     <a href="#table">Table &amp; spa</a>
     <a href="#arrival">Arrival</a>
@@ -23,18 +28,20 @@
   <a class="top-cta" href="#book">Book a stay</a>
 </header>
 
-<!-- 1 · HERO -->
+<!-- 1 · HERO: the house at dusk. The card turns through five views. -->
 <section class="hero" id="hero" data-hero>
   <div class="hero-pin">
     <div class="hero-media">
-      <img class="slide is-on" data-slide src="assets/hero.webp" alt="The Vael hotel at dusk on a black sand coast">
-      <video class="slide hero-video" data-hero-video muted loop playsinline preload="none" poster="assets/hero.webp" data-src="assets/hero.mp4"></video>
+      <img class="slide is-on" data-slide src="assets/hero.webp" alt="The Vael hotel at dusk on a black sand coast" fetchpriority="high">
+      <video class="slide hero-video" data-hero-video muted loop playsinline preload="none" poster="assets/hero.webp" data-src="assets/hero.mp4" aria-hidden="true"></video>
       <img class="slide" data-slide src="assets/pool.webp" alt="The cliff-edge pool in the evening mist" loading="lazy">
       <img class="slide" data-slide src="assets/beach.webp" alt="Lanterns along the black sand beach at blue hour" loading="lazy">
+      <img class="slide" data-slide src="assets/view-columns.webp" alt="Suites set into tall basalt columns as waves break below" loading="lazy">
+      <img class="slide" data-slide src="assets/view-headland.webp" alt="The hotel at the tip of a basalt headland, seen from the air" loading="lazy">
       <div class="hero-shade"></div>
     </div>
 
-    <h1 class="hero-title ghost" data-hero-title>
+    <h1 class="hero-title ghost">
       <span class="line"><span>Stay where</span></span>
       <span class="line"><span>the land ends.</span></span>
     </h1>
@@ -42,9 +49,9 @@
     <p class="hero-note">Twelve suites in basalt and glass, set into a black sand coast. Warm stone, a long table, and the sea at every window.</p>
 
     <button class="glass hero-card" type="button" data-card aria-live="polite">
-      <span class="card-count"><b data-card-n>1</b> / 3</span>
+      <span class="card-count"><b data-card-n>1</b> / 5</span>
       <span class="card-title" data-card-title>The house at dusk</span>
-      <span class="card-text">Tap to see the coast from three places.</span>
+      <span class="card-text" data-card-text>Tap to see the coast from five places.</span>
       <span class="card-bar"><i data-card-bar></i></span>
     </button>
 
@@ -54,8 +61,25 @@
 
 <main id="story">
 
-<!-- 2 · THE COAST (bento) -->
-<section class="coast" data-coast>
+<!-- 2 · THE SEA: slides up over the hero. The coast below rises over it on a ridge of basalt. -->
+<section class="ridge" id="sea" data-ridge>
+  <div class="ridge-pin" data-ridge-pin>
+    <div class="ridge-media">
+      <img src="assets/landing.webp" srcset="assets/landing-sm.webp 960w, assets/landing.webp 1920w" sizes="100vw" alt="The Vael hotel at dusk, its glass glowing above a black sand beach" loading="lazy">
+      <video class="ridge-video" data-ridge-video muted loop playsinline preload="none" poster="assets/landing.webp" data-src="assets/landing.mp4" aria-hidden="true"></video>
+      <div class="ridge-shade"></div>
+    </div>
+
+    <h2 class="ridge-title ghost">
+      <span class="line"><span>Warm inside,</span></span>
+      <span class="line"><span>wild outside.</span></span>
+    </h2>
+  </div>
+</section>
+
+<!-- 3 · THE COAST (bento), riding up on the rocks -->
+<section class="coast" id="coast" data-coast>
+  <div class="coast-rocks" data-rocks aria-hidden="true"><img src="assets/rocks.webp" alt="" width="2400" height="662"></div>
   <div class="wrap">
     <p class="eyebrow">The coast</p>
     <h2 class="big ghost" data-split>An hour from anywhere, and not a minute more.</h2>
@@ -76,7 +100,7 @@
   </div>
 </section>
 
-<!-- 3 · SUITES (horizontal) -->
+<!-- 4 · SUITES (horizontal) -->
 <section class="suites" id="suites" data-suites>
   <div class="suites-pin">
     <div class="suites-head wrap">
@@ -111,10 +135,10 @@
   </div>
 </section>
 
-<!-- 4 · TABLE & SPA -->
+<!-- 5 · TABLE & SPA -->
 <section class="table" id="table" data-table>
   <div class="table-pin">
-    <div class="table-img a"><img src="assets/dining.webp" alt="The long table by candlelight" loading="lazy"></div>
+    <div class="table-img a"><img src="assets/fire.webp" alt="Whole fish and leeks on the grill over an open fire" loading="lazy"></div>
     <div class="table-img b"><img src="assets/spa.webp" alt="The basalt spa" loading="lazy"></div>
     <div class="table-copy wrap">
       <p class="eyebrow">Table &amp; spa</p>
@@ -123,7 +147,7 @@
   </div>
 </section>
 
-<!-- 5 · ARRIVAL -->
+<!-- 6 · ARRIVAL -->
 <section class="arrival" id="arrival" data-arrival>
   <div class="arrival-pin">
     <div class="arrival-media">
@@ -137,10 +161,11 @@
   </div>
 </section>
 
-<!-- 6 · BOOK -->
+<!-- 7 · BOOK -->
 <section class="book" id="book" data-book>
-  <img class="book-bg" src="assets/beach.webp" alt="" loading="lazy">
+  <img class="book-bg" src="assets/book.webp" alt="" loading="lazy">
   <div class="book-shade"></div>
+  <div class="book-lantern" aria-hidden="true"><img src="assets/lantern.webp" alt="" width="520" height="1139" loading="lazy"></div>
   <div class="wrap book-inner">
     <p class="eyebrow">Book</p>
     <h2 class="big ghost">Come for the quiet.</h2>
@@ -161,6 +186,6 @@
 </section>
 
 </main>
-<script src="app.js"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
